@@ -1,6 +1,3 @@
-<div align="center">
-  <img width="590" height="300" src="https://media1.tenor.com/m/7X1-kFc7UHsAAAAC/deadpool-game.gif" />
-</div>
 
 
 <div align="center">
