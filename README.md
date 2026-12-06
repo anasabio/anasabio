@@ -24,22 +24,22 @@
 
 <div align="center">
   <!-- Primeira linha de ícones -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" alt="Node.js logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="50" alt="AWS logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="Java logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="Python logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="50" alt="Cplus"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" />
+<img src="https://cdn.simpleicons.org/python/FFFFFF" height="40" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#" />
+<img src="https://cdn.simpleicons.org/express/FFFFFF" height="40" alt="Express" />
+<img src="https://cdn.simpleicons.org/django/FFFFFF" height="40" alt="Django" />
 </div>
 
 </br>
 
 <div align="center">
   <!-- Segunda linha de ícones -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="50" alt="C# logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" height="50" alt="Swift"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="Docker logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"height="50" alt="Mysql"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" height="50" alt="Kali" />
+<img src="https://cdn.simpleicons.org/kalilinux/FFFFFF" height="40" alt="Kali Linux" />
+<img src="https://cdn.simpleicons.org/parrotsecurity/FFFFFF" height="40" alt="Parrot OS" />
+<img src="https://cdn.simpleicons.org/wireshark/FFFFFF" height="40" alt="Wireshark" />
+<img src="https://cdn.simpleicons.org/metasploit/FFFFFF" height="40" alt="Metasploit" />
+<img src="https://cdn.simpleicons.org/burpsuite/FFFFFF" height="40" alt="Burp Suite" />
           
 </div>
 
