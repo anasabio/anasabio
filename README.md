@@ -1,14 +1,5 @@
 
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/sabio-b727b8325/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn logo" />
-  </a>
-  <a href="https://www.instagram.com/st.sttc/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Instagram logo" />
-  </a>
-</div>
-
 <br>
 
 <h3 align="center">Olá! Meu nome é Sabio 👋</h3>
