@@ -67,7 +67,6 @@ Improve continuously.
 
 <div align="center">
 
-**ANA SABIO**
 
 `CYBERSECURITY × SOFTWARE`
 
